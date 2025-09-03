@@ -1,0 +1,18 @@
+# Arquivos do Python
+__pycache__/
+*.pyc
+
+# Pasta do Ambiente Virtual - NUNCA ENVIE ISSO!
+venv/
+.venv/
+
+# Banco de Dados local - NUNCA ENVIE ISSO!
+db.sqlite3
+*.sqlite3
+
+# Pasta com os vídeos que os usuários sobem - NUNCA ENVIE ISSO!
+media/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db

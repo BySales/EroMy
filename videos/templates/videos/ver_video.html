@@ -1,0 +1,11 @@
+<h1>{{ video.title }}</h1>
+<p><a href="{% url 'videos:lista_videos' %}"><- Voltar para a lista</a></p>
+
+<video width="800" controls>
+    <source src="{{ video.video_file.url }}" type="video/mp4">
+    Seu navegador não suporta a tag de vídeo.
+</video>
+
+<hr>
+<h3>Descrição:</h3>
+<p>{{ video.description|linebreaks }}</p>

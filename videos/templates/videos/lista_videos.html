@@ -1,0 +1,22 @@
+<h1>Meus Vídeos Legendados</h1>
+
+<p>
+    Bem-vindo, {{ user.username }}! | 
+    <form action="{% url 'logout' %}" method="post" style="display: inline;">
+        {% csrf_token %}
+        <button type="submit" style="background:none; border:none; padding:0; color:blue; text-decoration:underline; cursor:pointer;">
+            Sair
+        </button>
+    </form>
+</p>
+
+<hr>
+
+{% for video in videos %}
+    <div>
+        <h3>{{ video.title }}</h3>
+        <p><a href="{% url 'videos:ver_video' video.id %}">Assistir Agora</a></p>
+    </div>
+{% empty %}
+    <p>Nenhum vídeo encontrado.</p>
+{% endfor %}
